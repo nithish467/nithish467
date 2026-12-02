@@ -69,9 +69,7 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nithish467&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00CFFF&icon_color=00CFFF&text_color=E6EDF3" alt="Nithish's GitHub statistics"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithish467&layout=compact&hide_border=true&bg_color=0D1117&title_color=00CFFF&text_color=E6EDF3" alt="Most used languages"/>
 
 <br/>
 
